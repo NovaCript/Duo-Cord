@@ -1,0 +1,5 @@
+{
+  "name": "DuoCord",
+  "description": "A private real-time communication platform for two people, featuring chat and voice capabilities.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
